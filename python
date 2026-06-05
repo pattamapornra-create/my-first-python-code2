@@ -1,0 +1,55 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/pattamapornra-create/my-first-python-code2/blob/main/python\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"ปัทมาพร รัตนขจิตวงศ์\"\n",
+        "print(f\"สวัสดี! ชื่อ{name}และนี่คือโค้ดแรกของgithub\")\n",
+        "name = \"ภูริทัศน์ พงษ์ศิริพัฒน์\"\n",
+        "print(f\"สวัสดี! ชื่อ{name}และนี่คือโค้ดแรกของgithub\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "h4bufFb9n_AP",
+        "outputId": "c257e92b-d6b4-49e4-e247-1d2d75d3464e"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "สวัสดี! ชื่อปัทมาพร รัตนขจิตวงศ์และนี่คือโค้ดแรกของgithub\n",
+            "สวัสดี! ชื่อภูริทัศน์ พงษ์ศิริพัฒน์และนี่คือโค้ดแรกของgithub\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "colab": {
+      "name": "Welcome To Colab",
+      "toc_visible": true,
+      "provenance": [],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
+}
